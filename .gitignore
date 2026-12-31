@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+temp.py
+data/
+.vscode/
+report/
+CIFAR10_SSL_Project_Master_Document.docx

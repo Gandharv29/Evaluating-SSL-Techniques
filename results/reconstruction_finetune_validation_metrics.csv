@@ -1,0 +1,5 @@
+method,label_fraction,best_epoch,best_val_accuracy,best_val_precision,best_val_recall,best_val_macro_f1
+reconstruction_ssl,1pct,18,0.38,0.41230158730158734,0.38,0.3184782608695652
+reconstruction_ssl,5pct,20,0.44,0.4468800033693651,0.44000000000000006,0.42588820348259937
+reconstruction_ssl,10pct,19,0.538,0.5605920986982014,0.538,0.5305843084910774
+reconstruction_ssl,25pct,20,0.6064,0.6129715207852476,0.6064,0.6005714375893698

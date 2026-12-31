@@ -1,0 +1,5 @@
+method,label_fraction,best_epoch,best_val_accuracy,test_accuracy,test_macro_f1
+baseline,1pct,20,0.32,0.2216,0.1554688417677428
+baseline,5pct,18,0.344,0.3741,0.35790402567726554
+baseline,10pct,18,0.456,0.4471,0.4418308710631965
+baseline,25pct,20,0.5784,0.585,0.5726116107710028
